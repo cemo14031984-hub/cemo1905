@@ -129,6 +129,14 @@
       text-stroke: 2px var(--red);
     }
 
+    h1.year {
+      display: block;
+      margin-top: 8px;
+      color: var(--yellow);
+      -webkit-text-stroke: 2px var(--red);
+      text-stroke: 2px var(--red);
+    }
+
     .quote {
       max-width: 520px;
       margin: 32px 0 28px;
@@ -192,19 +200,18 @@
     .large-crest {
       position: relative;
       z-index: 2;
-      width: min(72%, 350px);
+      width: min(76%, 360px);
       aspect-ratio: 1;
       display: grid;
       place-items: center;
-      padding: 14px;
       border-radius: 50%;
       overflow: hidden;
       filter: drop-shadow(10px 14px 0 rgba(81, 3, 10, .28));
     }
 
     .large-crest img {
-      width: 100%;
-      height: 100%;
+      width: 86%;
+      height: 86%;
       object-fit: contain;
     }
 
@@ -256,14 +263,15 @@
     <main>
       <section class="hero-copy" id="tarih">
         <p class="eyebrow">İzmir'in Ateş İzi</p>
-        <h1>Cemo <span>1925</span></h1>
+        <h1>Cemo</h1>
+        <h1 class="year">1925</h1>
         <p class="quote">Kırmızıyla sarı, yan yana; Göztepe aşkı, İzmir'den kalbe taşınan büyük bir gurur.</p>
         <div class="since" id="ruhs">Güçlü Tarih • Büyük Ruh</div>
       </section>
 
       <section class="hero-art" id="aşk" aria-label="Göztepe logosu">
         <div class="large-crest">
-          <img src="goztepe-logo.png?v=8" alt="Göztepe 1925 logosu">
+          <img src="goztepe-amblem.png?v=9" alt="Göztepe 1925 logosu">
         </div>
       </section>
     </main>
