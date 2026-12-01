@@ -172,9 +172,10 @@
       position: absolute;
       width: 420px;
       height: 420px;
-      border: 34px solid var(--yellow);
+      border: 28px solid var(--yellow);
       border-radius: 50%;
-      box-shadow: 0 0 0 14px var(--red), 0 0 0 18px var(--yellow);
+      background: var(--yellow);
+      box-shadow: 0 0 0 12px var(--red), 0 0 0 16px var(--yellow);
       opacity: .95;
     }
 
@@ -191,12 +192,14 @@
     .large-crest {
       position: relative;
       z-index: 2;
-      width: min(68%, 330px);
+      width: min(72%, 350px);
       aspect-ratio: 1;
       display: grid;
       place-items: center;
-      padding: 10px;
-      filter: drop-shadow(12px 16px 0 rgba(81, 3, 10, .32));
+      padding: 14px;
+      border-radius: 50%;
+      overflow: hidden;
+      filter: drop-shadow(10px 14px 0 rgba(81, 3, 10, .28));
     }
 
     .large-crest img {
@@ -231,8 +234,8 @@
       .hero-copy { min-height: 430px; padding: 48px 28px 42px; }
       h1 { letter-spacing: -2px; }
       .hero-art { min-height: 420px; }
-      .hero-art::before { width: 300px; height: 300px; }
-      .large-crest { width: min(68%, 250px); }
+      .hero-art::before { width: 300px; height: 300px; border-width: 22px; }
+      .large-crest { width: min(72%, 250px); }
     }
   </style>
 </head>
@@ -260,7 +263,7 @@
 
       <section class="hero-art" id="aşk" aria-label="Göztepe logosu">
         <div class="large-crest">
-          <img src="goztepe-logo-transparent.png?v=3" alt="Göztepe 1905 logosu">
+          <img src="goztepe-logo-transparent.png?v=5" alt="Göztepe 1905 logosu">
         </div>
       </section>
     </main>
